@@ -54,10 +54,12 @@ Coverage: July 2024 to December 2025.
 ## Dashboard
 
 ### Page 1: Overview
-![Overview](docs/overview.png)
+<img width="1301" height="810" alt="image" src="https://github.com/user-attachments/assets/40b5ec3a-b3ca-47d3-a49a-7b00d1cba940" />
+
 
 ### Page 2: Who churns and why
-![Who churns and why](docs/who_churns_and_why.png)
+<img width="1265" height="797" alt="image" src="https://github.com/user-attachments/assets/9a7c881b-7640-4eda-b226-5aff9a408215" />
+
 
 ---
 
