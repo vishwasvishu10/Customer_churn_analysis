@@ -145,16 +145,7 @@ Engagement is measured over each customer's **first two months** only, and custo
 
 ---
 
-## How to reproduce
-
-1. Run `notebooks/customer_churn.ipynb` to clean the raw CSVs.
-2. Create the tables in MySQL with `sql/create_tables.sql` and load the cleaned data.
-3. Open `powerbi/churn_dashboard.pbix`, update the MySQL connection and refresh.
-
----
-
 ## Author
 
 **Vishwas**
-Bengaluru, India
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+
