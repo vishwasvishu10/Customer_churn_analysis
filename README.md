@@ -147,5 +147,5 @@ Engagement is measured over each customer's **first two months** only, and custo
 
 ## Author
 
-**Vishwas**
+**Vishwas S**
 
